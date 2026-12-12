@@ -1,0 +1,34 @@
+Evolutionary Freedom of Intelligence (EFI)
+From Structural Coverage and Intelligence Proliferation to Open-Ended Method Evolution
+
+Version 0.1.0 | Initial Research Milestone
+
+What happens when intelligence begins to learn not only new methods, but also how to produce, inherit, and improve the mechanisms through which methods evolve?
+
+Evolutionary Freedom of Intelligence (EFI) is a research perspective, conceptual framework, and open research relay emerging from the Structural Intelligence (SI) research program. It explores a possible transition from the discovery and organization of intelligence structures to the deliberate engineering of intelligence growth and, ultimately, the recursive learning of growth mechanisms themselves.
+
+EFI brings together four mutually reinforcing research pillars:
+
+1. Structural Coverage — Information, links, and recursively representable transformations provide a common architectural perspective for organizing intelligence. Functional and growth closures connect representation, localization, execution, evaluation, inheritance, generation, and method learning. The proposed coverage is an architectural assessment, not a claim of theoretical completeness.
+
+2. Intelligence Proliferation — Node CCC Intelligence Inheritance (NCII), selective inheritance, generative intelligence seeds, and method composition expand the candidate space beyond local mutation. The Growing Intelligence Cantilever illustrates how independently qualified intermediate extensions may support further exploration across intelligence gaps.
+
+3. Recursive Method Evolution — Flow Intelligence Units (FIUs), residual-driven learning, and recursive method-production pipelines provide candidate mechanisms for learning task methods, learning how to produce methods, and improving the mechanisms of method learning. Candidate generation remains distinct from independent qualification and authorized integration.
+
+4. Evolutionary Freedom — Intelligence may progressively expand its evolutionary possibilities through selective inheritance, collective learning, and intergenerational transmission. Evolutionary freedom here refers to the capacity for bounded, open-ended structural and methodological evolution, rather than metaphysical free will, consciousness, unlimited resources, or unrestricted operational authority.
+
+A central engineering hypothesis concerns a possible post-Transformer development: the bidirectional integration of Word-Encoding LLMs with CCC-Encoding Intelligence through Event Language. This architecture would investigate whether practical experience can be converted into reusable structural assets, actively localized, selectively inherited, qualified, and used to improve method-learning mechanisms. CCC-Encoding Intelligence may initially be implemented as an external structural engine rather than a second large language model.
+
+The proposed three-stage MVP progresses from External Structural Intelligence to Learned Dual Encoding and then to Recursive Intelligence Evolution. A multidimensional scaling perspective complements conventional parameter scaling with research questions concerning language, structure, methods, inheritance, proliferation, and evolutionary mechanisms. These dimensions are hypotheses for investigation, not established scaling laws.
+
+An irrigation analogy captures the motivation: beyond benefiting from the flow of intelligence in language data, future systems might learn to collect, organize, distribute, reuse, and regenerate intelligence, and eventually improve the infrastructure that enables those activities. The analogy does not imply that existing LLMs lack engineered infrastructure or that the proposed architecture has demonstrated superior performance.
+
+The initial edition organizes 14 core papers, 6 research extensions, 5 proposed engineering specifications, 6 illustrative examples, research registries and validation roadmaps, discussion archives, and 17 conceptual figures. Comparative experiments are proposed for inheritance and proliferation, dual encoding, recursive method learning, intergenerational inheritance, and collective learning. The release presents a research agenda and candidate architectures; it does not report completed comparative experiments or establish the superiority of EFI mechanisms.
+
+EFI invites researchers in artificial intelligence, machine learning, knowledge representation, software engineering, evolutionary computation, cognitive science, and collective intelligence to inherit individual concepts, challenge claims, construct counterexamples, implement small experiments, or develop alternative architectures. Participation does not require acceptance of the entire SI framework. Negative results and well-supported counterexamples are valuable research contributions.
+
+The inheritance of intelligence may become the inheritance of the capacity to grow intelligence.
+
+Inspire · Explain · Encourage · Relay.
+
+Keywords: Evolutionary Freedom of Intelligence; Structural Intelligence; Intelligence Proliferation; Recursive Method Learning; Node CCC Intelligence Inheritance; Flow Intelligence Units; Residual Intelligence; Dual Encoding; Event Language; Language Scaling; Open-Ended Evolution; Intergenerational Intelligence Inheritance; Collective Learning; Research Relay.

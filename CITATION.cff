@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: >-
+  If you use, discuss, extend, or build upon this research, please cite
+  this version of Evolutionary Freedom of Intelligence and identify the
+  specific research assets inherited or examined where appropriate.
+title: "Evolutionary Freedom of Intelligence: From Structural Coverage and Intelligence Proliferation to Open-Ended Method Evolution"
+type: dataset
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: "0.1.0"
+abstract: >-
+  Evolutionary Freedom of Intelligence (EFI) is a research perspective,
+  conceptual framework, and open research relay within Structural
+  Intelligence (SI). It synthesizes four research pillars: structural
+  coverage, intelligence proliferation, recursive method evolution, and
+  evolutionary freedom. EFI investigates how selective inheritance,
+  intelligence seeds, compositional pipelines, residual-driven learning,
+  and independent qualification may enable intelligence systems to learn
+  and improve their own growth mechanisms. It proposes a dual-encoding
+  architecture connecting word-encoded intelligence with CCC-encoded
+  structural intelligence through bidirectional event translation, and
+  outlines a three-stage MVP for investigating recursive intelligence
+  evolution. The repository contains conceptual papers, extensions,
+  proposed engineering specifications, illustrative examples, research
+  hypotheses, validation plans, and discussion records. These assets
+  constitute a research program rather than evidence of a validated
+  autonomous intelligence system or a demonstrated scaling law.
+keywords:
+  - Evolutionary Freedom of Intelligence
+  - Structural Intelligence
+  - Intelligence Proliferation
+  - Recursive Method Learning
+  - Node CCC Intelligence Inheritance
+  - Flow Intelligence Units
+  - Residual Intelligence
+  - Dual Encoding
+  - Event Language
+  - Language Scaling
+  - Open-Ended Evolution
+  - Intergenerational Intelligence Inheritance
+  - Collective Learning
+  - Research Relay
+# Add repository-code, doi, date-released, and license after verification.
+# The research inception date is 2026-12-12; it is not a verified release date.
+# Confirm author attribution and the final repository license before release.
