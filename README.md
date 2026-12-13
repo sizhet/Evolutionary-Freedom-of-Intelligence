@@ -312,7 +312,16 @@ Read the [Relay Invitation](RELAY-INVITATION.md), [Future Directions](FUTURE-DIR
 
 Suggested provisional citation: *Evolutionary Freedom of Intelligence: From Structural Coverage and Intelligence Proliferation to Open-Ended Method Evolution*, v0.1.0 (2026). Use the final author metadata and registered DOI when available. No DOI is asserted here. The repository maintainer should confirm the license and rename the Zenodo metadata source to `.zenodo.json` for the intended release workflow, if required.
 
-## 18. Closing perspective
+---
+
+## 18. DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
+## 19. Closing perspective
 
 Intelligence may learn not only how to solve problems, but how to produce methods; not only how to inherit methods, but how to improve inheritance; not only how to evolve, but how to improve its mechanisms of evolution.
 
