@@ -75,7 +75,7 @@ NCII adds an especially important perspective: an existing intelligence asset ne
 
 The resulting coverage is a historical research judgment. It does not establish mathematical completeness, universal applicability, implementation completeness, or superiority over alternative architectures. New foundational structures may still be discovered. The coverage matrix should remain revisable as evidence and counterexamples accumulate.
 
-See [EFI-003](EFI-003-Historical-Structural-Coverage-of-SI.md) and the planned [SI structural coverage matrix](../research/SI-STRUCTURAL-COVERAGE-MATRIX.md).
+See [EFI-003](EFI-003-Historical-Structural-Coverage-of-SI.md) and [SI structural coverage matrix](../research/SI-STRUCTURAL-COVERAGE-MATRIX.md).
 
 ## 4. Two coupled closures
 
@@ -268,4 +268,4 @@ Intelligence may learn how to grow, how to inherit, and how to improve the mecha
 
 ### Research lineage and publication note
 
-This overview draws on the preceding SI research discussions, especially MET, DGML-IFL, IBMT, GRMI, LMSI, MSCWEA, CICWE, RDI, MI-SESI, TCI, MCN-MLP, FIU, and NCII. Formal version-specific citations and DOI identifiers should be reconciled against actual release records before publication. Relative links and figure references follow the planned EFI repository layout; companion assets are to be generated separately.
+This overview draws on the preceding SI research discussions, especially MET, DGML-IFL, IBMT, GRMI, LMSI, MSCWEA, CICWE, RDI, MI-SESI, TCI, MCN-MLP, FIU, and NCII. Formal version-specific citations and DOI identifiers should be reconciled against actual release records before publication. Relative links and figure references follow the EFI repository layout; companion assets are to be generated separately.

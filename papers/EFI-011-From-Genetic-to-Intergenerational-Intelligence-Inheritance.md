@@ -242,7 +242,7 @@ Open questions include how to measure tacit intelligence loss, distinguish benef
 
 A relay participant need not adopt the entire SI framework. A useful contribution may be a counterexample to an inheritance claim, a reproducible handoff experiment, an alternative representation, a better qualification mechanism, or a comparison with existing cultural or computational learning systems.
 
-See [EX-006](../examples/EX-006-Intergenerational-Intelligence-and-Collective-Learning.md), [SPEC-002](../specs/SPEC-002-Intelligence-Seed-and-Inheritance-Interfaces.md), [EXT-005](../extensions/EXT-005-Human-Freedom-and-Intergenerational-Intelligence.md), and the [Relay Invitation](../RELAY-INVITATION.md). These are planned companion assets; their links should be checked before release.
+See [EX-006](../examples/EX-006-Intergenerational-Intelligence-and-Collective-Learning.md), [SPEC-002](../specs/SPEC-002-Intelligence-Seed-and-Inheritance-Interfaces.md), [EXT-005](../extensions/EXT-005-Human-Freedom-and-Intergenerational-Intelligence.md), and the [Relay Invitation](../RELAY-INVITATION.md). 
 
 The historical significance of intelligence inheritance may lie not only in preserving what previous generations knew, but also in preserving and improving how they learned.
 

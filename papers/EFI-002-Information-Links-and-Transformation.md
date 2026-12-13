@@ -276,4 +276,4 @@ Structural coverage is not the end of research. It is potential infrastructure f
 - [Comparative Intelligence of CCC Encoding and Word Encoding](https://github.com/sizhet/Comparative-Intelligence-of-CCC-Encoding-and-Word-Encoding)
 - [Residual and Directional Intelligence](https://github.com/sizhet/Residual-and-Directional-Intelligence)
 
-*Editorial note: This text is part of the planned EFI v0.1.0 relay. Companion files and the figure are planned repository assets; predecessor repository versions and formal DOI citations require verification before release. No empirical results are claimed.*
+*Editorial note: This text is part of the EFI v0.1.0 relay. Companion files and the figure are repository assets; predecessor repository versions and formal DOI citations require verification before release. No empirical results are claimed.*

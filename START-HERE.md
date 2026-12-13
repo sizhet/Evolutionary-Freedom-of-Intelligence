@@ -89,7 +89,7 @@ For developers who prefer a small executable experiment over a large conceptual 
 5. [EX-005: Three-Stage Dual-Encoding MVP](examples/EX-005-Three-Stage-Dual-Encoding-MVP.md)
 6. [MVP Validation Roadmap](research/MVP-VALIDATION-ROADMAP.md)
 
-Consult [implementation/README.md](implementation/README.md) for the planned implementation entry point. Examples are experiment designs, not claims that executable implementations already exist.
+Consult [implementation/README.md](implementation/README.md) for the implementation entry point. Examples are experiment designs, not claims that executable implementations already exist.
 
 ### Route E — Critical evaluation and falsification (30–60 minutes)
 
@@ -228,7 +228,7 @@ See [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) for research openings.
 | [CHANGELOG](CHANGELOG.md) | Version history |
 | [LICENSE](LICENSE) | Applicable licensing terms |
 
-Reading times are approximate editorial suggestions. Links follow the planned v0.1.0 repository layout; verify them against the assembled release. No DOI is asserted here before registration. No experimental result is claimed by this navigation document.
+Reading times are approximate editorial suggestions. Links follow the v0.1.0 repository layout; verify them against the assembled release. No DOI is asserted here before registration. No experimental result is claimed by this navigation document.
 
 ## 14. A closing invitation
 

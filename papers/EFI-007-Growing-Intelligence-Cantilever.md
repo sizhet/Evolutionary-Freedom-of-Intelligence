@@ -279,7 +279,7 @@ Related EFI texts:
 - [SPEC-003 — Recursive Method Evolution and Qualification](../specs/SPEC-003-Recursive-Method-Evolution-and-Qualification.md)
 - [Research validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Conceptual antecedents include NCII, FIU, RDI, MET, DGML-IFL, and earlier Calling Graph Gaps Bridging research. Formal repository versions and DOI references should be verified before release. Planned relative links and the figure refer to the intended EFI repository structure.
+Conceptual antecedents include NCII, FIU, RDI, MET, DGML-IFL, and earlier Calling Graph Gaps Bridging research. Formal repository versions and DOI references should be verified before release. 
 
 Researchers need not adopt the entire architecture. A better gap-localization method, a counterexample to inheritance, a more efficient support-discovery strategy, or an alternative qualification mechanism may each become a valuable relay contribution.
 

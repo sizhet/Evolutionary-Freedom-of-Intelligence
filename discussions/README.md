@@ -145,7 +145,7 @@ Original Chinese expressions may be retained alongside English interpretations w
 
 The discussion archive does not supersede the formal claims registry, specifications, or experimental protocols. Where terminology or evidence status differs, the discrepancy should be recorded and reconciled rather than silently erased.
 
-No EFI comparative experiment is reported as completed by this navigation document. Repository links and figure references follow the planned v0.1.0 structure and require release-time verification.
+No EFI comparative experiment is reported as completed by this navigation document. Repository links and figure references follow the v0.1.0 structure and require release-time verification.
 
 ## 13. Invitation to Relay
 

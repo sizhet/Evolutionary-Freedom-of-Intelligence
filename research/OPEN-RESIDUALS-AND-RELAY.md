@@ -13,7 +13,7 @@
 
 EFI is intended as a research perspective, conceptual framework, research manifesto, and open Relay Piece. Its historical synthesis of Structural Intelligence (SI) is not a declaration that the research space has been exhausted. Rather, the proposed coverage of structural expression and intelligence growth provides a starting point from which remaining uncertainties can be localized more precisely.
 
-This document organizes those uncertainties into researchable residuals. It complements [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), and the planned [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md). A residual may concern an unrepresented phenomenon, a failed method, an unsupported claim, an inefficient learning mechanism, or a limitation of the research process itself.
+This document organizes those uncertainties into researchable residuals. It complements [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), and [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md). A residual may concern an unrepresented phenomenon, a failed method, an unsupported claim, an inefficient learning mechanism, or a limitation of the research process itself.
 
 A research question is not automatically a demonstrated deficiency. The registry therefore distinguishes anticipated gaps from observed failures. All entries below are open research questions or proposed engineering investigations unless explicitly supported by subsequently registered evidence.
 

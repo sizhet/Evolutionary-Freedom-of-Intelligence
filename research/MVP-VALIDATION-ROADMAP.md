@@ -295,4 +295,4 @@ The engineering objective is not maximum recursion. It is sustainable, qualified
 - [Three-Stage Dual-Encoding MVP](../examples/EX-005-Three-Stage-Dual-Encoding-MVP.md)
 - [Intergenerational Intelligence](../examples/EX-006-Intergenerational-Intelligence-and-Collective-Learning.md)
 
-**Release note:** All experiments, numerical pilot parameters, gates and implementation layouts in this document are proposals. No experimental results are asserted. Relative links follow the planned repository structure and require release-time verification. Compatibility with earlier SI repositories requires explicit interface review.
+**Release note:** All experiments, numerical pilot parameters, gates and implementation layouts in this document are proposals. No experimental results are asserted. Relative links follow the repository structure and require release-time verification. Compatibility with earlier SI repositories requires explicit interface review.

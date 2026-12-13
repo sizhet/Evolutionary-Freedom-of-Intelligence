@@ -247,4 +247,4 @@ Evolutionary freedom is not the absence of constraints. It is the possibility of
 - [Research claims and evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [Relay invitation](../RELAY-INVITATION.md)
 
-*Release note: Relative links refer to the planned EFI repository layout. Figure availability, upstream DOI identifiers, interface compatibility, and bibliography remain subject to release verification. No experimental results are asserted in this extension.*
+*Release note: Relative links refer to the EFI repository layout. Figure availability, upstream DOI identifiers, interface compatibility, and bibliography remain subject to release verification. No experimental results are asserted in this extension.*

@@ -238,7 +238,7 @@ Related repository texts:
 - [SPEC-004 — Dual-Encoding and Event Translation Interfaces](../specs/SPEC-004-Dual-Encoding-and-Event-Translation-Interfaces.md)
 - [EX-004 — Word-to-CCC and Event Intelligence Conversion](../examples/EX-004-Word-to-CCC-and-Event-Intelligence-Conversion.md)
 
-The figure and forward links are planned repository assets. Prior SI research on LMSI, CICWE, NCII, FIU, RDI, and method learning provides conceptual lineage; exact external DOI citations and interface compatibility should be checked before release. Related fields include event sourcing, provenance models, information extraction, semantic parsing, and neuro-symbolic learning. No novelty claim over these fields is established here.
+The figure and forward links are repository assets. Prior SI research on LMSI, CICWE, NCII, FIU, RDI, and method learning provides conceptual lineage; exact external DOI citations and interface compatibility should be checked before release. Related fields include event sourcing, provenance models, information extraction, semantic parsing, and neuro-symbolic learning. No novelty claim over these fields is established here.
 
 > An experience may become an Event. An Event may support a structural intelligence asset. A qualified asset may become a donor. A donor may contribute to a new method. And the mechanisms that translate experience into growing intelligence may themselves become objects of learning.
 

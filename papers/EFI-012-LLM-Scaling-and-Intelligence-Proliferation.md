@@ -48,7 +48,7 @@ EFI does not claim that intelligence proliferation explains the fitted exponents
 | FIU | Recursive composition and two-layer method intelligence | Can production pipelines themselves be learned? |
 | NCII | Partial, full, conditional, and multi-source inheritance | Can qualified donor fragments expand useful generation? |
 
-This table is a synthesis of the preceding research discussions, not an audit of completed implementations or empirical findings. EFI-003 and the planned coverage matrix provide the broader historical context.
+This table is a synthesis of the preceding research discussions, not an audit of completed implementations or empirical findings. EFI-003 and the coverage matrix provide the broader historical context.
 
 ## 4. Implicit Intelligence Seeds in LLMs
 
@@ -197,7 +197,7 @@ Can implicit method fragments be reliably identified without mistaking generated
 
 Researchers need not accept the entire SI framework to participate. A contribution may challenge the seed hypothesis, build a stronger baseline, improve an encoding, identify a counterexample, or demonstrate a more efficient alternative. Negative results and qualified failures are valuable intelligence assets for the next relay.
 
-See [EFI-005](EFI-005-NCII-and-Intelligence-Seed-Proliferation.md), [EFI-008](EFI-008-Pipeline-and-Recursive-Method-Learning.md), [EFI-009](EFI-009-Learning-the-Mechanisms-of-Intelligence-Evolution.md), [EXT-004](../extensions/EXT-004-Multidimensional-Intelligence-Scaling.md), and the planned [validation roadmap](../research/MVP-VALIDATION-ROADMAP.md).
+See [EFI-005](EFI-005-NCII-and-Intelligence-Seed-Proliferation.md), [EFI-008](EFI-008-Pipeline-and-Recursive-Method-Learning.md), [EFI-009](EFI-009-Learning-the-Mechanisms-of-Intelligence-Evolution.md), [EXT-004](../extensions/EXT-004-Multidimensional-Intelligence-Scaling.md), and [validation roadmap](../research/MVP-VALIDATION-ROADMAP.md).
 
 ## 18. Conclusion
 

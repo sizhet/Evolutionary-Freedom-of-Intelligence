@@ -263,7 +263,7 @@ A contributor may challenge a representation, supply a missing lifecycle interfa
 
 Before release, reconcile this matrix with the exact versions of SPEC-001 and the claims, hypothesis and residual registries. Verify historical repository titles, DOI metadata, relative links, and figure labels. Before promoting implementation coverage, inspect executable artifacts and run the declared tests. Preserve disagreements as explicit alternative mappings rather than forcing a premature unified taxonomy.
 
-This document does not certify the historical repositories, and the planned figures are not experimental evidence.
+This document does not certify the historical repositories, and the figures are not experimental evidence.
 
 ## 18. Conclusion
 

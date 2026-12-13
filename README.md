@@ -206,7 +206,7 @@ The primary objective is qualified net competence rather than asset count or rec
 - [FIGURE INDEX](FIGURE-INDEX.md): diagrams and insertion guidance.
 - [AUTHORS' REFLECTION](AUTHORS-REFLECTION.md): intellectual origins and research spirit.
 
-| Directory | Purpose | Planned contents |
+| Directory | Purpose | Contents |
 |---|---|---|
 | `papers/` | Core conceptual and architectural research | EFI-001–014 |
 | `extensions/` | Forward-looking research directions | EXT-001–006 |

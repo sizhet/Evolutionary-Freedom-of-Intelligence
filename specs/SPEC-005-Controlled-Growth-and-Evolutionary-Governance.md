@@ -229,7 +229,7 @@ Related EFI documents:
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-These links follow the planned EFI repository structure. Compatibility with NCII, FIU, CDE, MTE, UTN and other preceding SI specifications requires a release-stage audit. No experiment, implementation or formal proof of open-ended evolution is claimed here.
+These links follow the EFI repository structure. Compatibility with NCII, FIU, CDE, MTE, UTN and other preceding SI specifications requires a release-stage audit. No experiment, implementation or formal proof of open-ended evolution is claimed here.
 
 The objective of evolutionary governance is not to freeze intelligence within its current structures. It is to preserve the conditions under which new possibilities can be explored, tested, inherited and improved without losing the integrity of the intelligence already accumulated.
 

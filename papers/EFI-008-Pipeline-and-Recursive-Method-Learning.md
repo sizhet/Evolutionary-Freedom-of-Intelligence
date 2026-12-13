@@ -210,7 +210,7 @@ The relay invites independent implementations, negative results, alternative arc
 - [EX-003 — Recursive Method Learning Pipeline](../examples/EX-003-Recursive-Method-Learning-Pipeline.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-These links refer to the planned EFI repository structure. Formal citations and interface versions for the preceding FIU, NCII, MET, DGML-IFL, and related SI research should be reconciled before release.
+These links refer to the EFI repository structure. Formal citations and interface versions for the preceding FIU, NCII, MET, DGML-IFL, and related SI research should be reconciled before release.
 
 ## 18. Conclusion: From Intelligence Production to Learning Its Production
 

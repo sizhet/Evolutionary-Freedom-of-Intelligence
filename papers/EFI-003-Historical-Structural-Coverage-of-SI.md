@@ -331,7 +331,7 @@ Selected predecessor research repositories for subsequent source-level verificat
 - [Trajectory Channel Intelligence](https://github.com/sizhet/Trajectory-Channel-Intelligence)
 - [Market Curve Normalization and Method Learning Proliferation](https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation)
 
-FIU and NCII are additionally central conceptual predecessors. Their canonical repository URLs and version-specific DOI references should be added after verification. The present synthesis is based on the research discussions and is not a completed audit of the predecessor repositories. Forward links refer to planned EFI assets.
+FIU and NCII are additionally central conceptual predecessors. Their canonical repository URLs and version-specific DOI references should be added after verification. The present synthesis is based on the research discussions and is not a completed audit of the predecessor repositories. Forward links refer to EFI assets.
 
 ## Closing Reflection
 

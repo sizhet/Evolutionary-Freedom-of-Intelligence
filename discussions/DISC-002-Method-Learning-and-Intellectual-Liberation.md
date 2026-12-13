@@ -267,6 +267,6 @@ That is the intellectual opening that EFI seeks to preserve.
 
 ---
 
-**Archive note:** This document preserves selected original Chinese expressions and provides interpretive English translations. Other formulations and engineering illustrations are thematic reconstructions, not attributed verbatim dialogue. Figure references and cross-document links follow the planned EFI repository layout and require release-time verification. No experiment is reported as completed.
+**Archive note:** This document preserves selected original Chinese expressions and provides interpretive English translations. Other formulations and engineering illustrations are thematic reconstructions, not attributed verbatim dialogue. Figure references and cross-document links follow the EFI repository layout and require release-time verification. No experiment is reported as completed.
 
 [Discussion index](README.md) · [Previous discussion](DISC-001-Historical-Closure-and-Evolutionary-Freedom.md) · [Next discussion](DISC-003-Post-Transformer-and-Dual-Encoding-Intelligence.md)

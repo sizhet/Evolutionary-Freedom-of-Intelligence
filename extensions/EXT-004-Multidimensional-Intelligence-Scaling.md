@@ -210,4 +210,4 @@ The next advance in intelligence may come not only from increasing the rainfall 
 
 **Related EFI texts:** [EFI-012](../papers/EFI-012-LLM-Scaling-and-Intelligence-Proliferation.md), [EFI-013](../papers/EFI-013-From-Implicit-Intelligence-to-Active-Structural-Learning.md), [EFI-009](../papers/EFI-009-Learning-the-Mechanisms-of-Intelligence-Evolution.md), [SPEC-005](../specs/SPEC-005-Controlled-Growth-and-Evolutionary-Governance.md), [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md).
 
-**Release note:** Figure references and planned repository links are intentional placeholders pending completion of the EFI repository. No experiments have been executed for this extension.
+**Release note:** Figure references and repository links are intentional placeholders pending completion of the EFI repository. No experiments have been executed for this extension.

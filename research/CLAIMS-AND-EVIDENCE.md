@@ -69,7 +69,7 @@ These are proposed registry labels, not a replacement for the asset qualificatio
 
 **Claim.** The SI research series appears to cover a broad set of intelligence lifecycle roles, including representation, organization, localization, comparison, execution, residual discovery, inheritance, generation, learning, integration, and relay.
 
-**Basis.** [EFI-003](../papers/EFI-003-Historical-Structural-Coverage-of-SI.md), [SPEC-001](../specs/SPEC-001-Intelligence-Lifecycle-and-Coverage-Framework.md), and the planned [coverage matrix](SI-STRUCTURAL-COVERAGE-MATRIX.md).
+**Basis.** [EFI-003](../papers/EFI-003-Historical-Structural-Coverage-of-SI.md), [SPEC-001](../specs/SPEC-001-Intelligence-Lifecycle-and-Coverage-Framework.md), and [coverage matrix](SI-STRUCTURAL-COVERAGE-MATRIX.md).
 
 **Boundary.** Structural coverage, functional coverage, lifecycle coverage, and implementation coverage are distinct. No mathematical completeness, exhaustive literature survey, or complete repository audit is asserted. NCII adds a significant inheritance perspective but does not establish that no further foundational structures are needed.
 

@@ -9,7 +9,7 @@
 
 ![Event Language and Active Structural Discovery](../figures/Fig-014-Event-Language-and-Active-Structural-Discovery.png)
 
-*Figure 014. Event-mediated structural discovery and language evolution. Conceptual architecture; the figure is a planned repository asset.*
+*Figure 014. Event-mediated structural discovery and language evolution. Conceptual architecture.*
 
 ## 1. Abstract
 

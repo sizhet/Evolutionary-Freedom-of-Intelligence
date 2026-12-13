@@ -238,7 +238,7 @@ The two prospective application carriers, MI-SESI and RDI, MAY use different dom
 - [SPEC-005](SPEC-005-Controlled-Growth-and-Evolutionary-Governance.md) refines governance, budgets and rollback.
 - [Coverage matrix](../research/SI-STRUCTURAL-COVERAGE-MATRIX.md) and [validation roadmap](../research/MVP-VALIDATION-ROADMAP.md) are intended companion records.
 
-Open residuals include inventory completeness relative to specific domains, interoperability with source SI specifications, granularity-dependent coverage, cost-aware qualification, cross-plane evidence propagation, and the conditions under which recursive learning yields net benefits. These are research tasks, not established results. Relative links target the planned repository structure and require release-time verification.
+Open residuals include inventory completeness relative to specific domains, interoperability with source SI specifications, granularity-dependent coverage, cost-aware qualification, cross-plane evidence propagation, and the conditions under which recursive learning yields net benefits. These are research tasks, not established results. Relative links target the repository structure and require release-time verification.
 
 ## 18. Closing principle
 

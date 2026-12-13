@@ -303,4 +303,4 @@ The promise of EFI is not that intelligence has no limits. It is that intelligen
 - [Claims and evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [Relay invitation](../RELAY-INVITATION.md)
 
-**Release note:** Relative links follow the planned EFI repository structure. Figures and companion documents may not yet exist during drafting. Formal DOI references and prior SI specification versions require release-stage verification. No experimental results are claimed in this paper.
+**Release note:** Relative links follow the EFI repository structure. Figures and companion documents may not yet exist during drafting. Formal DOI references and prior SI specification versions require release-stage verification. No experimental results are claimed in this paper.

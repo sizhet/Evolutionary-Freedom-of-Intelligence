@@ -261,7 +261,7 @@ A failed inheritance experiment, if carefully documented, may itself become a va
 - [EX-002 — NCII-Based Growing Intelligence Cantilever](../examples/EX-002-NCII-Based-Growing-Intelligence-Cantilever.md)
 - [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md)
 
-Predecessor research includes NCII, FIU, MET, DGML-IFL, IBMT, GRMI, RDI, CICWE, and MCN-MLP. Their roles are summarized conceptually here; formal bibliographic identifiers and exact specification compatibility should be checked against the released repositories before publication. Relative links and the figure are planned repository assets and may not yet exist in the working tree.
+Predecessor research includes NCII, FIU, MET, DGML-IFL, IBMT, GRMI, RDI, CICWE, and MCN-MLP. Their roles are summarized conceptually here; formal bibliographic identifiers and exact specification compatibility should be checked against the released repositories before publication. Relative links and the figure are repository assets and may not yet exist in the working tree.
 
 ## 18. Closing Perspective
 

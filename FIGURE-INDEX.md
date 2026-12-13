@@ -8,7 +8,7 @@
 
 ## 1. Purpose
 
-This index registers the 17 planned research illustrations, their intended meanings, primary insertion points and evidence boundaries. It is a semantic contract for the figures, not certification that every rendered label or file conforms. The paper, specification and experimental protocol definitions take precedence over illustrative shorthand.
+This index registers the 17 research illustrations, their intended meanings, primary insertion points and evidence boundaries. It is a semantic contract for the figures, not certification that every rendered label or file conforms. The paper, specification and experimental protocol definitions take precedence over illustrative shorthand.
 
 ## 2. Master index
 | ID | Figure | Primary document |

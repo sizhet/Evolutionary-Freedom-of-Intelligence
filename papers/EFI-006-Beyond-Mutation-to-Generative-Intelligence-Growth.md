@@ -233,4 +233,4 @@ The long-term horizon is not simply the evolution of methods, but the evolution 
 - [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [Relay Invitation](../RELAY-INVITATION.md)
 
-*Repository links follow the planned v0.1.0 structure; some targets and figures may not yet exist during drafting.*
+*Repository links follow the v0.1.0 structure; some targets and figures may not yet exist during drafting.*

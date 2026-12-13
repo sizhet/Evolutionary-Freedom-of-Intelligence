@@ -231,7 +231,7 @@ This layout is optional and may be adapted to the experiment. Do not publish res
 
 ## 16. Current status and next step
 
-This README defines a proposed engineering scaffold. It does not certify executable modules, passing tests, benchmark results, a registered DOI, or an implemented recursive intelligence system. Repository paths refer to the planned v0.1.0 structure and should be checked against the final release tree.
+This README defines a proposed engineering scaffold. It does not certify executable modules, passing tests, benchmark results, a registered DOI, or an implemented recursive intelligence system. Repository paths refer to the v0.1.0 structure and should be checked against the final release tree.
 
 The recommended first contribution is a deterministic task simulator, a fixed baseline, an event and residual registry, and a single independently qualified inheritance transaction. Only after that loop is observable should the system learn how to improve it.
 

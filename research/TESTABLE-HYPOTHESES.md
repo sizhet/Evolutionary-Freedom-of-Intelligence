@@ -321,7 +321,7 @@ Transfer to MI-SESI through historical market replay without live trading, and t
 - [Recursive Method Evolution and Qualification](../specs/SPEC-003-Recursive-Method-Evolution-and-Qualification.md)
 - [Dual Encoding and Event Translation Interfaces](../specs/SPEC-004-Dual-Encoding-and-Event-Translation-Interfaces.md)
 
-Relative links and proposed figure references follow the planned repository structure; verify them before release. This registry is a proposed research design, not an audit of earlier DOI repositories or their implementation evidence.
+Relative links and proposed figure references follow the repository structure; verify them before release. This registry is a proposed research design, not an audit of earlier DOI repositories or their implementation evidence.
 
 ## 18. Closing principle
 

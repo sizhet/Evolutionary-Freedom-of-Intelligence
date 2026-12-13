@@ -269,4 +269,4 @@ A relay contributor may implement a single interface, challenge a growth operato
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Relay Invitation](../RELAY-INVITATION.md)
 
-*Release note: relative links and figure placements follow the planned EFI repository structure. Interface compatibility, formal references, and figure availability require repository-wide verification before release.*
+*Release note: relative links and figure placements follow the EFI repository structure. Interface compatibility, formal references, and figure availability require repository-wide verification before release.*

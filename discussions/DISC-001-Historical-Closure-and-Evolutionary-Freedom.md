@@ -243,6 +243,6 @@ The Chinese expressions that motivated this research deserve to remain visible a
 - [EFI-011 — From Genetic to Intergenerational Intelligence Inheritance](../papers/EFI-011-From-Genetic-to-Intergenerational-Intelligence-Inheritance.md)
 - [Authors' Reflection](../AUTHORS-REFLECTION.md)
 
-All relative links refer to the planned EFI repository layout and should be checked before release. No experimental results are reported in this discussion archive.
+All relative links refer to the EFI repository layout and should be checked before release. No experimental results are reported in this discussion archive.
 
 *Inspire. Explain. Encourage. Relay.*

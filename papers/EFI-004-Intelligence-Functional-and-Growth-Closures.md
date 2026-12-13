@@ -145,7 +145,7 @@ The cantilever metaphor is useful because it distinguishes speculative reach fro
 
 The growth closure should therefore preserve local evidence, dependency relationships, and the possibility of retracting downstream assets when an upstream support is invalidated.
 
-See [EFI-007](EFI-007-Growing-Intelligence-Cantilever.md) for the planned dedicated treatment.
+See [EFI-007](EFI-007-Growing-Intelligence-Cantilever.md) for the dedicated treatment.
 
 ## 9. Pipeline composition and recursive method learning
 
@@ -272,7 +272,7 @@ Researchers need not adopt the entire SI framework to participate. A small count
 
 This paper draws conceptually on earlier SI work concerning differential trees and CCC, MET, DGML-IFL, IBMT, GRMI, MES-SI, RDI, CICWE, FIU, and NCII. Their roles are summarized here as research inheritance, not as independently audited implementation evidence. Formal repository versions and DOI references should be verified before release.
 
-Related EFI texts (planned repository links):
+Related EFI texts:
 
 - [EFI-003 — Historical Structural Coverage of SI](EFI-003-Historical-Structural-Coverage-of-SI.md)
 - [EFI-005 — NCII and Intelligence Seed Proliferation](EFI-005-NCII-and-Intelligence-Seed-Proliferation.md)

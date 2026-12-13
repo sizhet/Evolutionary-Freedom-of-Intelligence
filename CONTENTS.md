@@ -2,7 +2,7 @@
 
 **From Structural Coverage and Intelligence Proliferation to Open-Ended Method Evolution**
 
-Version: v0.1.0 | Date: 2026-12-12 | Status: planned release inventory
+Version: v0.1.0 | Date: 2026-12-12 | Status: release ready
 
 > Inspire · Explain · Encourage · Relay.
 
@@ -184,7 +184,7 @@ These are proposed comparisons, not reported results. Use matched resource budge
 
 ## 14. Release inventory
 
-| Asset family | Planned files |
+| Asset family | Files |
 |---|---:|
 | Root documents | 15 |
 | Papers | 14 |

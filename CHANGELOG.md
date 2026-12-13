@@ -144,7 +144,7 @@ Existing LLMs already depend on substantial engineering. The analogy is not a li
 
 ### 12. Added — Figures and Repository Navigation
 
-The planned initial figure set comprises Fig-001 through Fig-017. The figures support the four pillars, the dual-encoding architecture, Event Language, the three-stage MVP, collective learning, and the irrigation analogy.
+The initial figure set comprises Fig-001 through Fig-017. The figures support the four pillars, the dual-encoding architecture, Event Language, the three-stage MVP, collective learning, and the irrigation analogy.
 
 Root navigation includes README, START-HERE, CONTENTS, GLOSSARY, FIGURE-INDEX, AUTHORS-REFLECTION, FUTURE-DIRECTIONS, and RELAY-INVITATION. Release metadata, citation metadata, and a ResearchGate overview accompany the edition when finalized.
 

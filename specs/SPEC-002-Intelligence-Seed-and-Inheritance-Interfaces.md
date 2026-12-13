@@ -244,7 +244,7 @@ The proposed contracts should be reconciled with NCII's inheritance interfaces, 
 
 *Figure 007. Conceptual illustration of qualified extensions becoming new anchors and donors.*
 
-These relative links follow the planned EFI repository structure; their targets and formal external DOI citations require release-time verification.
+These relative links follow the EFI repository structure; their targets and formal external DOI citations require release-time verification.
 
 A donor provides a possibility, not a guarantee. A seed provides a starting point, not a finished intelligence asset. A qualified Delta can extend the current structure and become a donor for another generation. The mechanism that discovers, inherits and qualifies such Deltas may itself become a learning object.
 

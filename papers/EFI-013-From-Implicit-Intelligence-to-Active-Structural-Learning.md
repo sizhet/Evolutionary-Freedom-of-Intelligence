@@ -309,4 +309,4 @@ The research horizon is not simply a Word-Encoding LLM accompanied by a CCC-Enco
 
 ---
 
-*Release note: Figure paths and cross-document links refer to the planned EFI v0.1.0 repository. The proposed interfaces, examples, and experiments are conceptual and have not been executed. No DOI or empirical performance claim is assigned here.*
+*Release note: Figure paths and cross-document links refer to the EFI v0.1.0 repository. The proposed interfaces, examples, and experiments are conceptual and have not been executed. No DOI or empirical performance claim is assigned here.*

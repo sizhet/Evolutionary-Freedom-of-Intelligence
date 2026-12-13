@@ -222,4 +222,4 @@ A qualified method may solve a task. A qualified production mechanism may improv
 - [SPEC-005 — Controlled Growth and Evolutionary Governance](../specs/SPEC-005-Controlled-Growth-and-Evolutionary-Governance.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-**Evidence boundary:** This laboratory specifies a proposed implementation and evaluation protocol. No comparative runs, measured gains or cross-repository compatibility audit are claimed. Figure and document links refer to the planned EFI repository layout and require release-time verification.
+**Evidence boundary:** This laboratory specifies a proposed implementation and evaluation protocol. No comparative runs, measured gains or cross-repository compatibility audit are claimed. Figure and document links refer to the EFI repository layout and require release-time verification.
