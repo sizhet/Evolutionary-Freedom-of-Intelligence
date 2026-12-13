@@ -87,7 +87,7 @@ Here, $m$ identifies a method, $x_t$ is an input, $c_t$ is the execution context
 
 The proposed update is not automatically accepted:
 
-$$ S_{t+1}=\operatorname{QualifyMerge}(S_t,\Delta S_t,e_t) $$
+$$ S_{t+1}=\mathrm{QualifyMerge}(S_t,\Delta S_t,e_t) $$
 
 Qualification may accept, reject, defer, or conditionally admit an update. External effects must be governed separately; rejecting a structural update cannot necessarily undo an action already taken in the world.
 

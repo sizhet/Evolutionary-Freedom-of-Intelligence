@@ -105,13 +105,13 @@ Proliferation means the generation of multiple potentially useful descendants fr
 Let A_t denote the available asset set, E_t the observed experience, R_t the localized residuals, and G_t the candidate-generation mechanism. A conceptual lifecycle is:
 
 $$
-C_t = G_t(A_t,E_t,R_t),\qquad Q_t = \operatorname{Qualify}(C_t;V_t,B_t).
+C_t = G_t(A_t,E_t,R_t),\qquad Q_t = \mathrm{Qualify}(C_t;V_t,B_t).
 $$
 
 Here V_t represents the validation protocol and B_t the resource budget. The qualified subset Q_t may be integrated through a versioned operation:
 
 $$
-A_{t+1}=\operatorname{Integrate}(A_t,Q_t).
+A_{t+1}=\mathrm{Integrate}(A_t,Q_t).
 $$
 
 Integration may revise, retire, or branch existing assets; it need not monotonically increase the number of active assets. Qualification is always relative to an explicit scope and evidence standard.
@@ -157,7 +157,7 @@ The next step is to make the pipeline's own design an object of learning. A syst
 Conceptually:
 
 $$
-G_{t+1}=\operatorname{QualifyUpdate}(G_t,\Delta G_t).
+G_{t+1}=\mathrm{QualifyUpdate}(G_t,\Delta G_t).
 $$
 
 A successful update is a higher-order intelligence asset. It may become a donor for another learning pipeline. This is a proposed route toward the evolution of intelligence evolution, not a guarantee of indefinite improvement.

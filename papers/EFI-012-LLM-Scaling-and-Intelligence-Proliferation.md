@@ -138,8 +138,8 @@ Each stage must demonstrate incremental benefit before the next is justified. A 
 Let A_t be qualified intelligence assets, E_t observed practice evidence, R_t localized residuals, and G_t a versioned generation policy. Under a declared budget:
 
 $$\Delta A_t=G_t(A_t,E_t,R_t),$$
-$$A_{t+1}=\operatorname{QualifyMerge}(A_t,\Delta A_t),$$
-$$G'_{t+1}=\operatorname{Learn}(G_t,A_t,E_t,R_t).$$
+$$A_{t+1}=\mathrm{QualifyMerge}(A_t,\Delta A_t),$$
+$$G'_{t+1}=\mathrm{Learn}(G_t,A_t,E_t,R_t).$$
 
 The proposed policy G' becomes G at the next step only after independent policy-level qualification. QualifyMerge may reject, quarantine, replace, or retire assets; growth need not mean monotonic asset count. These equations are interface-level abstractions, not convergence results. Net competence can decline, and recursive updates can amplify errors.
 
