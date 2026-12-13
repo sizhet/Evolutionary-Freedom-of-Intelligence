@@ -9,6 +9,8 @@ authors:
   - family-names: Tan
     given-names: Sizhe
 version: "0.1.0"
+license: Apache-2.0
+date-released: '2026-12-12'
 abstract: >-
   Evolutionary Freedom of Intelligence (EFI) is a research perspective,
   conceptual framework, and open research relay within Structural
