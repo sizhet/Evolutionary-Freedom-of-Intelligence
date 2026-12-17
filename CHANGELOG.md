@@ -15,8 +15,9 @@ This document records significant changes to the EFI research framework, its res
 
 ## [0.1.0] — Initial Research Edition
 
-**Research inception:** 2026-12-12  
-**Release status:** Prepared for initial publication; publication and DOI registration are not asserted here.  
+**Release date:** 2026-12-17  
+**DOI:** to be added when available.
+**Release status:** Initial publication.  
 **Edition type:** Research perspective, conceptual framework, research manifesto, and open relay piece.
 
 ### 1. Research Origin
