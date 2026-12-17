@@ -155,8 +155,10 @@ Rainfall represents upstream language and experience; reservoirs represent CCC, 
 - [ ] Check Fig-016 and Fig-017 for collective inheritance and the three irrigation stages.
 - [ ] Remove unsupported performance claims, fabricated measurements and validation badges.
 - [ ] Verify all relative image links, captions and alt texts.
+
 ## 8. Evidence and revision policy
 Use E0 (articulated) or E1 (designed) only where justified by the claim registry. A diagram is not itself evidence of E2 (demonstrated), E3 (compared) or E4 (replicated). See [Claims and Evidence](research/CLAIMS-AND-EVIDENCE.md). Record figure corrections in [CHANGELOG.md](CHANGELOG.md). Preserve stable figure IDs; revise the image and caption together. If a revision changes a scientific claim, update the relevant paper, specification and hypothesis registry as well.
+
 ## 9. Open figure relay
 Researchers may propose clearer diagrams, alternative architectures, counterexamples and eventually empirical plots. New empirical figures should identify the experiment, data, evaluation protocol, uncertainty and resource costs. Preserve alternative perspectives when they represent genuinely different assumptions rather than silently merging them.
 **Inspire · Explain · Encourage · Relay.**
