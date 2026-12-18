@@ -71,7 +71,7 @@ The release explores seven possible dimensions of intelligence scaling: paramete
 
 ## 6. Research assets in this initial edition
 
-The release inventory comprises 76 files across the following asset families. Counts describe the intended repository structure and should be checked against the final release tree.
+The release inventory comprises 78 files across the following asset families. Counts describe the intended repository structure and should be checked against the final release tree.
 
 | Asset family | Count | Scope |
 |---|---:|---|
