@@ -240,7 +240,9 @@ Representative SI project entry points (formal DOI/version verification pending)
 - [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence)
 - [MSCWEA](https://github.com/sizhet/Metric-Space-CCC-Words-Encoding-and-Applications)
 - [CICWE](https://github.com/sizhet/Comparative-Intelligence-of-CCC-Encoding-and-Word-Encoding)
-
+- [NCII](https://github.com/sizhet/Node-CCC-Intelligence-Inheritance)
+- [EFI](https://github.com/sizhet/Evolutionary-Freedom-of-Intelligence)
+    
 EFI companion documents: [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md), [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md), [Recursive Method Evolution](../specs/SPEC-003-Recursive-Method-Evolution-and-Qualification.md), and [Three-Stage Dual-Encoding MVP](../examples/EX-005-Three-Stage-Dual-Encoding-MVP.md).
 
 ## 18. Research relay and conclusion

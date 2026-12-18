@@ -146,7 +146,7 @@ The repository was designed as a research perspective, conceptual framework, res
 | Extensions (6) | Preserve exploratory directions, including post-Transformer research |
 | Specs (5) | Define candidate interfaces and qualification contracts |
 | Examples (6) | Provide Bottom-Up experimental entry points |
-| Research (6) | Register claims, hypotheses, residuals, baselines, roadmap, and coverage |
+| Research (8) | Register claims, hypotheses, residuals, baselines, roadmap, and coverage |
 | Discussions (4 plus index) | Preserve the intellectual development of the research program |
 | Figures (17) | Communicate relationships and conceptual architectures |
 | Implementation | Provide a starting point for reproducible engineering |

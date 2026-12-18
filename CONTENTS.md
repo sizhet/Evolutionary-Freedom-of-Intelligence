@@ -191,11 +191,11 @@ These are proposed comparisons, not reported results. Use matched resource budge
 | Extensions | 6 |
 | Specifications | 5 |
 | Examples | 6 |
-| Research records | 6 |
+| Research records | 8 |
 | Discussions (including README) | 5 |
 | Figures | 17 |
 | Implementation and relay entry points | 2 |
-| **Total** | **76** |
+| **Total** | **78** |
 
 Counts describe the agreed v0.1.0 inventory, excluding future code, datasets and experiment outputs. Before release, verify case-sensitive paths, figure labels, citation metadata, licensing and evidence status. The non-hidden Zenodo metadata filename is a preparation convention; the integration filename should be checked at release. No DOI is asserted here.
 

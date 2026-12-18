@@ -80,11 +80,11 @@ The release inventory comprises 76 files across the following asset families. Co
 | Extensions | 6 | Dual encoding, Event Language, structural language learning, scaling, human inheritance and growth engineering |
 | Specifications | 5 | Lifecycle, inheritance, recursive learning, translation and governance interfaces |
 | Examples | 6 | Bottom-up experiments and illustrative workflows |
-| Research | 6 | Claims, hypotheses, residuals, roadmap, baselines and coverage matrix |
+| Research | 8 | Claims, hypotheses, residuals, roadmap, baselines and coverage matrix |
 | Discussions | 5 | Thematic records of the originating research discussions |
 | Figures | 17 | Conceptual and architectural illustrations |
 | Implementation and relay | 2 | Entry points for future engineering and research contributions |
-| **Total** | **76** | |
+| **Total** | **78** | |
 
 The figures are explanatory assets, not empirical result plots. The discussions preserve the development of ideas rather than serving as independent evidence or verbatim transcripts.
 
