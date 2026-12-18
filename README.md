@@ -310,7 +310,9 @@ Read the [Relay Invitation](RELAY-INVITATION.md), [Future Directions](FUTURE-DIR
 - ResearchGate overview: [EFI-v0.1.0-ResearchGate-Overview.pdf](EFI-v0.1.0-ResearchGate-Overview.pdf).
 - License: [LICENSE](LICENSE).
 
-Suggested provisional citation: *Evolutionary Freedom of Intelligence: From Structural Coverage and Intelligence Proliferation to Open-Ended Method Evolution*, v0.1.0 (2026). Use the final author metadata and registered DOI when available. No DOI is asserted here. The repository maintainer should confirm the license and rename the Zenodo metadata source to `.zenodo.json` for the intended release workflow, if required.
+Suggested provisional citation: *Evolutionary Freedom of Intelligence: From Structural Coverage and Intelligence Proliferation to Open-Ended Method Evolution*, v0.1.0 (2026). 
+
+DOI: 10.5281/zenodo.25366134
 
 ---
 
